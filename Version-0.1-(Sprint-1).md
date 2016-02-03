@@ -6,7 +6,7 @@
 
 
 
-![](http://s3images.coroflot.com/user_files/individual_files/195146_omhofyaip8hunxoi0ncexyeih.jpg)
+![](http://s2.subirimagenes.com/otros/previo/thump_9512058logo.jpg)
 
 
 ## INTRODUCCION
