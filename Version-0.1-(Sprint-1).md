@@ -53,6 +53,13 @@ A continuación nos aparecerá la pantalla con un menu en el que podremos ver
 los mensajes que dispone el usuario como sus amigos disponibles en la aplicación
 Tendremos la opción de mandarles fotos y de retroceder a la pantalla de login.
 
+##INTERFACE
+
+Ventana Login: implementada.
+Ventana Sign Up:implementada.
+Splash_Screen.implementada
+tabs_menu.implementada
+
 ##OPTIMIZACIÓN
 
 **Drawables adaptados:** Ahora cada drawable dispone de 4 versiones para optimizar el funcionamiento (hdpi, mdpi, xhdpi, xxhdpi).
