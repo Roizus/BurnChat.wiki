@@ -6,7 +6,7 @@
 
 
 
-![](http://s2.subirimagenes.com/otros/previo/thump_9512058logo.jpg)
+![](http://fdzeta.com/subir/images/t5dX.png)
 
 
 ## INTRODUCCION
