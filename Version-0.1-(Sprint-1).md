@@ -56,8 +56,11 @@ Tendremos la opción de mandarles fotos y de retroceder a la pantalla de login.
 ##INTERFACE
 
 Ventana Login: implementada.
+
 Ventana Sign Up:implementada.
+
 Splash_Screen.implementada
+
 tabs_menu.implementada
 
 ##OPTIMIZACIÓN
