@@ -43,7 +43,7 @@ Se ha usado la fuente gratuita de esta pagina web http://www.fontfabric.com/ arc
 
 ## MOCK UPS
 
-##Mecánica de Burchat
+##MECÁNICA DE BURN CHAT
 
 La aplicación comenzara con una presentación breve del nombre de aplicación y
 su logo la cual nos llevara a la pantalla de login,nos pedirá registrarnos en la interface signUP o si ya 
@@ -52,7 +52,8 @@ A continuación nos aparecerá la pantalla con un menu en el que podremos ver
 los mensajes que dispone el usuario como sus amigos disponibles en la aplicación
 Tendremos la opción de mandarles fotos y de retroceder a la pantalla de login.
 
-##Optimización
+##OPTIMIZACIÓN
 
 **Drawables adaptados:** Ahora cada drawable dispone de 4 versiones para optimizar el funcionamiento (hdpi, mdpi, xhdpi, xxhdpi).
+
 **Strings:** Externalización de strings para facilitar la internacionalización de la aplicación en un futuro. 
