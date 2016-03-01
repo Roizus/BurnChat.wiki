@@ -1,1 +1,1 @@
-Welcome to the BurnChat wiki!
+### Welcome to the BurnChat wiki!
