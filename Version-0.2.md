@@ -1,5 +1,6 @@
- 
-## Interfaces
+### Interfaces
+***
+
 
 Splash Screen: Con el icono de nuestra aplicacion (Diseño mas atractivo). 
 Menu Settings: Ventana de dialogo settings cambiada por menu settings horizontal "Drop-Left". Integrado unicamente en MainMenuScreen hasta poder hacer mas pruebas y asegurarnos de que el release a todas las pantallas es 100% fiable. 
