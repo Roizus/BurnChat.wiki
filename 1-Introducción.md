@@ -20,7 +20,7 @@ pone a prueba nuestros conocimientos y la capacidad de tomar decisiones trabajan
 
 
 
-## EQUIPO DE DESARROLLO
+## EQUIPO DE DESARROLLADORES
 ***
 * Alvaro Roizo Magan
 * Miguel Angel Garcia Garcia
