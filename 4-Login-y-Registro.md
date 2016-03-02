@@ -6,7 +6,11 @@
 ## INTRODUCCIÓN:
 
 
-Entre los requisitos que se nos solicito para que formaran parte de nuestra aplicación se encuentra la opción de poder llevar un registro usuarios para que se conecten  a nuestra aplicación . Este control lo llevamos a través de Parse.
+Entre los requisitos que se nos solicito para que formaran parte de nuestra aplicación se encuentra la opción de poder llevar un registro usuarios para que se conecten  a nuestra aplicación . Este control lo llevamos a través de nuestra cuenta en Parse.
+
+![](http://i64.tinypic.com/20j047m.png)
+
+
 
 En este layout podemos encontrar varias opciones:
 
