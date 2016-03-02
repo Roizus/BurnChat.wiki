@@ -26,7 +26,7 @@ Conjunto de usuarios registrados en nuestra aplicación los cuales anteriormente
 ![](http://i68.tinypic.com/140dnrc.png)
 
 
-## CODIGO
+## CÓDIGO
 ***
 
 ### Mensajes
