@@ -86,10 +86,10 @@ También hemos querido añadir una opción para conectarse a Github y así poder
 
 ###SignUp
 
-String sName= String.valueOf(username.getText()).trim();
+
+        String sName= String.valueOf(username.getText()).trim();
         String sPassword=String.valueOf(password.getText()).trim();
         String sEmail=String.valueOf(email.getText()).trim();
-
         Resources res=getResources();
         if(sName.isEmpty()){
             AlertDialog.Builder builder=new AlertDialog.Builder(SignUpActivity.this);
