@@ -21,9 +21,9 @@ Conjunto de usuarios registrados en nuestra aplicación los cuales anteriormente
 ## LAYOUT
 ***
 
-![](http://i63.tinypic.com/14w632x.png)
+![](http://i66.tinypic.com/71ie5e.png)
 
-![](http://i64.tinypic.com/33bmw74.png)
+![](http://i68.tinypic.com/140dnrc.png)
 
 
 ## CODIGO
