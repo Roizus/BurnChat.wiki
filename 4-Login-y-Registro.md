@@ -32,113 +32,116 @@ También hemos querido añadir una opción para conectarse a Github y así poder
 ***
 
 ### Login:
- _public void onclickLogin(View view){_
-        _getSupportActionBar().show();_
-        _showProgressBar();_
-        _String sName= String.valueOf(username.getText()).trim();_
-        _String sPassword=String.valueOf(password.getText()).trim();_
+    public void onclickLogin(View view){
+        getSupportActionBar().show();
+        showProgressBar();
+        String sName= String.valueOf(username.getText()).trim();
+        String sPassword=String.valueOf(password.getText()).trim();
 
 
-        _Resources res=getResources();_
-        _if(sName.isEmpty()){_
-            _AlertDialog.Builder builder=new AlertDialog.Builder(LoginActivity.this);_
-            _String message =_
-                    _String.format(res.getString(R.string.empty_field_message), sName);_
-            _builder.setMessage(message);_
-            _builder.setTitle("Username field");_
-            _builder.setPositiveButton(android.R.string.ok, null);_
-            _builder.setIcon(android.R.drawable.ic_dialog_alert);_
-            _AlertDialog dialog=builder.create();_
-            _dialog.show();_
+        Resources res=getResources();
+        if(sName.isEmpty()){
+            AlertDialog.Builder builder=new AlertDialog.Builder(LoginActivity.this);
+            String message =
+                    String.format(res.getString(R.string.empty_field_message), sName);
+            builder.setMessage(message);
+            builder.setTitle("Username field");
+            builder.setPositiveButton(android.R.string.ok, null);
+            builder.setIcon(android.R.drawable.ic_dialog_alert);
+            AlertDialog dialog=builder.create();
+            dialog.show();
 
-        _}else if(sPassword.isEmpty()){_
-            _AlertDialog.Builder builder=new AlertDialog.Builder(LoginActivity.this);_
-            _String message =_
-                    _String.format(res.getString(R.string.empty_field_message),sPassword);_
-            _builder.setMessage(message);_
-            _builder.setTitle("Password field");_
-            _builder.setPositiveButton(android.R.string.ok, null);_
-            _builder.setIcon(android.R.drawable.ic_dialog_alert);_
-            _AlertDialog dialog=builder.create();_
-            _dialog.show();_
-
-
-        _}_
-        _else{_
-            _ParseUser.logInInBackground(sName, sPassword, new LogInCallback() {_
-
-                _public void done(ParseUser user, ParseException e) {_
-                    _if (user != null) {_
-                        _Intent intent=new Intent(LoginActivity.this,MainActivity.class);_
-                        _intent.setFlags(Intent.FLAG_ACTIVITY_NEW_TASK| Intent.FLAG_ACTIVITY_CLEAR_TASK);_
-                        _startActivity(intent);_
-                    _} else {_
-                        _AlertDialog.Builder builder=new AlertDialog.Builder(LoginActivity.this);_
-                        _String message = "No se ha podido loguear el usuario";_
-                        _builder.setMessage(message);_
-                        _builder.setTitle("Error Login");_
-                        _builder.setPositiveButton(android.R.string.ok, null);_
-                        _builder.setIcon(android.R.drawable.ic_dialog_alert);_
-                        _AlertDialog dialog=builder.create();_
-                        _dialog.show();_
-                    _}_
-                    _hideProgressBar();_
-
-                _}_
-            _});_
+        }else if(sPassword.isEmpty()){
+            AlertDialog.Builder builder=new AlertDialog.Builder(LoginActivity.this);
+            String message =
+                    String.format(res.getString(R.string.empty_field_message),sPassword);
+            builder.setMessage(message);
+            builder.setTitle("Password field");
+            builder.setPositiveButton(android.R.string.ok, null);
+            builder.setIcon(android.R.drawable.ic_dialog_alert);
+            AlertDialog dialog=builder.create();
+            dialog.show();
 
 
-### SignUp
+        }
+        else{
+            ParseUser.logInInBackground(sName, sPassword, new LogInCallback() {
 
-_if(sName.isEmpty()){_
-            _AlertDialog.Builder builder=new AlertDialog.Builder(SignUpActivity.this);_
-            _String message =_
-                    _String.format(res.getString(R.string.empty_field_message), sName);_
-            _builder.setMessage(message);_
-            _builder.setTitle("Username field");_
-            _builder.setPositiveButton(android.R.string.ok, null);_
-            _builder.setIcon(android.R.drawable.ic_dialog_alert);_
-            _AlertDialog dialog=builder.create();_
-            _dialog.show();_
-        _}else if(sPassword.isEmpty()){_
-            _AlertDialog.Builder builder=new AlertDialog.Builder(SignUpActivity.this);_
-            _String message =_
-                    _String.format(res.getString(R.string.empty_field_message),sPassword);_
-            _builder.setMessage(message);_
-            _builder.setTitle("Password field");_
-            _builder.setPositiveButton(android.R.string.ok, null);_
-            _builder.setIcon(android.R.drawable.ic_dialog_alert);_
-            _AlertDialog dialog=builder.create();_
-            _dialog.show();_
-        _}else if(sEmail.isEmpty()){_
-            _AlertDialog.Builder builder=new AlertDialog.Builder(SignUpActivity.this);_
-            _String message =_
-                    _String.format(res.getString(R.string.empty_field_message),sEmail);_
-            _builder.setMessage(message);_
-            _builder.setTitle("e-mail field");_
-            _builder.setPositiveButton(android.R.string.ok, null);_
-            _builder.setIcon(android.R.drawable.ic_dialog_alert);_
-            _AlertDialog dialog=builder.create();_
-            _dialog.show();_
-        _}_
-        _else{_
-            _user.setUsername(sName);_
-            _user.setPassword(sPassword);_
-            _user.setEmail(sEmail);_
-            _user.signUpInBackground(new SignUpCallback() {_
-                _public void done(ParseException e) {_
-                    _if (e == null){_
+                public void done(ParseUser user, ParseException e) {
+                    if (user != null) {
+                        Intent intent=new Intent(LoginActivity.this,MainActivity.class);
+                        intent.setFlags(Intent.FLAG_ACTIVITY_NEW_TASK| Intent.FLAG_ACTIVITY_CLEAR_TASK);
+                        startActivity(intent);
+                    } else {
+                        AlertDialog.Builder builder=new AlertDialog.Builder(LoginActivity.this);
+                        String message = "No se ha podido loguear el usuario";
+                        builder.setMessage(message);
+                        builder.setTitle("Error Login");
+                        builder.setPositiveButton(android.R.string.ok, null);
+                        builder.setIcon(android.R.drawable.ic_dialog_alert);
+                        AlertDialog dialog=builder.create();
+                        dialog.show();
+                    }
+                    hideProgressBar();
+
+###SignUp
+
+String sName= String.valueOf(username.getText()).trim();
+        String sPassword=String.valueOf(password.getText()).trim();
+        String sEmail=String.valueOf(email.getText()).trim();
+
+        Resources res=getResources();
+        if(sName.isEmpty()){
+            AlertDialog.Builder builder=new AlertDialog.Builder(SignUpActivity.this);
+            String message =
+                    String.format(res.getString(R.string.empty_field_message), sName);
+            builder.setMessage(message);
+            builder.setTitle("Username field");
+            builder.setPositiveButton(android.R.string.ok, null);
+            builder.setIcon(android.R.drawable.ic_dialog_alert);
+            AlertDialog dialog=builder.create();
+            dialog.show();
+        }else if(sPassword.isEmpty()){
+            AlertDialog.Builder builder=new AlertDialog.Builder(SignUpActivity.this);
+            String message =
+                    String.format(res.getString(R.string.empty_field_message),sPassword);
+            builder.setMessage(message);
+            builder.setTitle("Password field");
+            builder.setPositiveButton(android.R.string.ok, null);
+            builder.setIcon(android.R.drawable.ic_dialog_alert);
+            AlertDialog dialog=builder.create();
+            dialog.show();
+        }else if(sEmail.isEmpty()){
+            AlertDialog.Builder builder=new AlertDialog.Builder(SignUpActivity.this);
+            String message =
+                    String.format(res.getString(R.string.empty_field_message),sEmail);
+            builder.setMessage(message);
+            builder.setTitle("e-mail field");
+            builder.setPositiveButton(android.R.string.ok, null);
+            builder.setIcon(android.R.drawable.ic_dialog_alert);
+            AlertDialog dialog=builder.create();
+            dialog.show();
+        }
+        else{
+            user.setUsername(sName);
+            user.setPassword(sPassword);
+            user.setEmail(sEmail);
+            user.signUpInBackground(new SignUpCallback() {
+                public void done(ParseException e) {
+                    if (e == null){
 
 
-                        _Intent intent=new Intent(SignUpActivity.this,MainActivity.class);_
-                        _intent.setFlags(Intent.FLAG_ACTIVITY_NEW_TASK| Intent.FLAG_ACTIVITY_CLEAR_TASK);_
-                        _startActivity(intent);_
-                    _} else {_
-                        _AlertDialog.Builder builder=new AlertDialog.Builder(SignUpActivity.this);_
-                        _String message = "No se ha podido crear el usuario";_
-                        _builder.setMessage(message);_
-                        _builder.setTitle("Error SignUp");_
-                        _builder.setPositiveButton(android.R.string.ok, null);_
-                        _builder.setIcon(android.R.drawable.ic_dialog_alert);_
-                        _AlertDialog dialog=builder.create();_
-                        _dialog.show();_
+                        Intent intent=new Intent(SignUpActivity.this,MainActivity.class);
+                        intent.setFlags(Intent.FLAG_ACTIVITY_NEW_TASK| Intent.FLAG_ACTIVITY_CLEAR_TASK);
+                        startActivity(intent);
+                    } else {
+                        AlertDialog.Builder builder=new AlertDialog.Builder(SignUpActivity.this);
+                        String message = "No se ha podido crear el usuario";
+                        builder.setMessage(message);
+                        builder.setTitle("Error SignUp");
+                        builder.setPositiveButton(android.R.string.ok, null);
+                        builder.setIcon(android.R.drawable.ic_dialog_alert);
+                        AlertDialog dialog=builder.create();
+                        dialog.show();
+                    }
+                    hideProgressBar();
