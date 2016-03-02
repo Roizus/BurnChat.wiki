@@ -32,11 +32,10 @@ public class MyTestCase extends ActivityInstrumentationTestCase2<LoginActivity> 
 
     protected void setUp() throws Exception {
         super.setUp();
-
-Obtengo la activity actual
+     Obtengo la activity actual
         actividad = getActivity();
 
-Instancio lo necesario (edittext y button)
+      Instancio lo necesario (edittext y button)
         username = (EditText) actividad.findViewById(R.id.usernameField);
        password = (EditText) actividad.findViewById(R.id.passwordField);
         login = (Button)actividad.findViewById(R.id.LoginButton);
@@ -54,28 +53,28 @@ Instancio lo necesario (edittext y button)
         Boolean UsuarioLogeado = false;
 
 
- Compruebo si el usuario esta logeado
+       Compruebo si el usuario esta logeado
         if (ParseUser.getCurrentUser()!=null) {
             ParseUser.logOut();
         }
 
- Meto prueba en el  Login
+       Meto prueba en el  Login
         TouchUtils.tapView(this, username);
         getInstrumentation().sendStringSync(Login);
 
- Meto prueba en el Password
+      Meto prueba en el Password
         TouchUtils.tapView(this, password);
         getInstrumentation().sendStringSync(Password);
 
- Clikeo el boton de LogIn
+      Clikeo el boton de LogIn
         TouchUtils.clickView(this, login);
- Guardo el nombre de la actividad en la que me encuentro ahora
+      Guardo el nombre de la actividad en la que me encuentro ahora
  y si ha ido bien deberia de llamarse "MainActivity"
         if (ParseUser.getCurrentUser()!=null) {
             UsuarioLogeado = true;
         }
 
-Comparo el nombre para ver si el resultado es el esperado
+       Comparo el nombre para ver si el resultado es el esperado
         assertTrue("Login result expect to be sucesfull and has been...", UsuarioLogeado);
     }
 }
