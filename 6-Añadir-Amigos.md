@@ -13,3 +13,48 @@ Tambien hemos implementarlo  para ver los usuarios registrados con un gridView.
 
 ## CÓDIGO
 ***
+
+ protected void onListItemClick(ListView l, View v, int position, long id) {
+        super.onListItemClick(l, v, position, id);
+
+        Context context = getApplicationContext();
+        CharSequence text = "Amigo añadido!";
+        CharSequence text2 = "Amigo borrado!";
+        int duration = Toast.LENGTH_SHORT;
+
+        if (getListView().isItemChecked(position)) {
+            // add the friend
+            mFriendsRelation.add(mUsers.get(position));
+            Toast toast = Toast.makeText(context, text, duration);
+            toast.show();
+        }
+        else {
+            // remove the friend
+            mFriendsRelation.remove(mUsers.get(position));
+            Toast toast = Toast.makeText(context, text2, duration);
+            toast.show();
+        }
+
+        mCurrentUser.saveInBackground(new SaveCallback() {
+            @Override
+            public void done(ParseException e) {
+                if (e != null) {
+                    Log.e(TAG, e.getMessage());
+                }
+            }
+        });
+    }
+
+    private void addFriendCheckmarks() {
+        mFriendsRelation.getQuery().findInBackground(new FindCallback<ParseUser>() {
+            @Override
+            public void done(List<ParseUser> friends, ParseException e) {
+                if (e == null) {
+                    // list returned - look for a match
+                    for (int i = 0; i < mUsers.size(); i++) {
+                        ParseUser user = mUsers.get(i);
+
+                        for (ParseUser friend : friends) {
+                            if (friend.getObjectId().equals(user.getObjectId())) {
+                                getListView().setItemChecked(i, true);
+                            }
