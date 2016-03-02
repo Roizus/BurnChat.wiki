@@ -1,4 +1,4 @@
-cc![](http://fdzeta.com/subir/images/t5dX.png)
+![](http://fdzeta.com/subir/images/t5dX.png)
 
 ## DESCRIPCIÓN
 ***
