@@ -8,7 +8,7 @@ Es una introduccion a la aplicacion, con un layout que muestra el icono de nuest
 
 ## LAYOUT
 ***
-![](blob:https%3A//mail.google.com/82271308-5b05-473e-96fa-359897de81d4)
+![](https://mail.google.com/mail/u/0/?ui=2&ik=e1f2f9611b&view=att&th=153364d0c26f700e&attid=0.1&disp=safe&realattid=1527675411810484224-local0&zw)
 
 ## CODIGO
 ***
