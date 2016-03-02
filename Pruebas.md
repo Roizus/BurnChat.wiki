@@ -77,7 +77,7 @@ public class MyTestCase extends ActivityInstrumentationTestCase2<LoginActivity> 
        //Comparo el nombre para ver si el resultado es el esperado
         assertTrue("Login result expect to be sucesfull and has been...", UsuarioLogeado);
     }
-}
+    }
 
 
 
