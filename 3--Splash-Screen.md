@@ -10,7 +10,7 @@ Es una introduccion a la aplicacion, con un layout que muestra el icono de nuest
 ***
 ![](http://i64.tinypic.com/16t7c5.png)
 
-## CODIGO
+## CÓDIGO
 ***
 
 _public class Splash_Screen extends Activity {_
