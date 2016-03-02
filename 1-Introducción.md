@@ -35,4 +35,4 @@ Hemos dividido la carga de trabajo en dos sprint siguiendo la metodología scrum
 
 
 
-![](http://i66.tinypic.com/3ctap.png)
+![](http://i65.tinypic.com/2v121k1.png)
