@@ -24,3 +24,94 @@ Conjunto de usuarios registrados en nuestra aplicación los cuales anteriormente
 
 ## CODIGO
 ***
+
+### Mensajes
+
+    convertView = LayoutInflater.from(mContext).inflate(R.layout.message_item, null);
+                holder = new ViewHolder();
+                holder.iconImageView = (ImageView)convertView.findViewById(R.id.messageIcon);
+                holder.nameLabel = (TextView)convertView.findViewById(R.id.senderLabel);
+                holder.timelabel =(TextView)convertView.findViewById(R.id.timelabel) ;
+                convertView.setTag(holder);
+            }
+            else {
+                holder = (ViewHolder)convertView.getTag();
+            }
+
+            ParseObject message = mMessages.get(position);
+
+            Date createdAt = message.getCreatedAt();
+            long now = new Date().getTime();
+            String convertedDate = DateUtils.getRelativeTimeSpanString(createdAt.getTime(),
+                    now,DateUtils.SECOND_IN_MILLIS).toString();
+
+            
+            holder.timelabel.setText(convertedDate);
+
+
+            if (message.getString(ParseConstants.KEY_FILE_TYPE).equals(ParseConstants.TYPE_IMAGE)) {
+                holder.iconImageView.setImageResource(R.drawable.ic_picture);
+            }
+            else {
+                holder.iconImageView.setImageResource(R.drawable.ic_video);
+            }
+            holder.nameLabel.setText(message.getString(ParseConstants.KEY_SENDER_NAME));
+
+            return convertView;
+        }
+
+        private static class ViewHolder {
+            ImageView iconImageView;
+            TextView nameLabel;
+            TextView timelabel;
+        }
+
+### Amigos
+
+                         Bundle savedInstanceState){
+        View rootView=inflater.inflate(R.layout.fragment_friends,container,false);
+        ProgressBar spinner=(ProgressBar) rootView.findViewById(R.id.progressBar);
+        spinner.setVisibility(View.GONE);
+
+         mGridView =(GridView)rootView.findViewById(R.id.friendGrid);
+
+        TextView emptyTextView =(TextView)rootView.findViewById(android.R.id.empty);
+        mGridView.setEmptyView(emptyTextView);
+
+        return rootView;
+    }
+
+    @Override
+    public void onResume() {
+        super.onResume();
+
+        mCurrentUser = ParseUser.getCurrentUser();
+        mFriendsRelation = mCurrentUser.getRelation(ParseConstants.FRIENDS_RELATION);
+
+        getActivity().setProgressBarIndeterminateVisibility(true);
+
+        ParseQuery<ParseUser> query = mFriendsRelation.getQuery();
+        query.addAscendingOrder(ParseConstants.USERNAME);
+        query.findInBackground(new FindCallback<ParseUser>() {
+            @Override
+            public void done(List<ParseUser> friends, ParseException e) {
+                getActivity().setProgressBarIndeterminateVisibility(false);
+
+                if (e == null) {
+                    mFriends = friends;
+
+                    String[] usernames = new String[mFriends.size()];
+                    int i = 0;
+                    for (ParseUser user : mFriends) {
+                        usernames[i] = user.getUsername();
+                        i++;
+                    }
+                    if (mGridView.getAdapter() == null) {
+                        UserAdapter adapter = new UserAdapter(getActivity(), mFriends);
+
+                        mGridView.setAdapter(adapter);
+                    } else {
+
+                        ((UserAdapter)mGridView.getAdapter()).refill(mFriends);
+                    }
+
