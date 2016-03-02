@@ -8,8 +8,7 @@ Es una introduccion a la aplicacion, con un layout que muestra el icono de nuest
 
 ## LAYOUT
 ***
-
-![](http://i.imgur.com/FygDYLF.png)
+![](blob:https%3A//mail.google.com/82271308-5b05-473e-96fa-359897de81d4)
 
 ## CODIGO
 ***
