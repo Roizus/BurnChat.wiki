@@ -28,7 +28,7 @@ También hemos querido añadir una opción para conectarse a Github y así poder
 ***
 
 
-## CODIGO
+## CÓDIGO
 ***
 
 ### Login:
