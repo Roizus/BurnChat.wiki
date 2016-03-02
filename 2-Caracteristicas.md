@@ -34,26 +34,6 @@ nexus-5
 
 Se ha usado la fuente gratuita de esta pagina web http://www.fontfabric.com/ archivo leadcoat.ttf
 
-## MOCK UPS
-
-**SPLASH SCREEN**
-![](http://i.imgur.com/FygDYLF.png)
-
-**LOGIN**
-![](http://i.imgur.com/1vUkGhX.png)
-
-**SIGNUP**
-![](http://i.imgur.com/PK0hTtj.png)
-
-**INBOX**
-![](http://i.imgur.com/KDIiQhj.png)
-
-**FRIENDS LIST**
-![](http://i.imgur.com/MKja007.png)
-
-**ADD FRIENDS**
-![](http://i.imgur.com/WpYbtYz.png)
-
 
 ##MECÁNICA DE BURN CHAT
 
