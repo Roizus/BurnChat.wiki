@@ -1,12 +1,6 @@
-#  Welcome to the BurnChat wiki!
-***
-
-
-
-
-
 # BURNCHAT
 ***
+
 
 
 
