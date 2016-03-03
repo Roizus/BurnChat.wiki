@@ -3,7 +3,8 @@
 ## DESCRIPCIÓN
 ***
 
-Es una introduccion a la aplicacion, con un layout que muestra el icono de nuestra aplicacion (Diseño mas atractivo) ,durante un tiempo determinado.
+Es una introducción a la aplicación, con un layout que muestra el icono de nuestra aplicación (Diseño mas atractivo) ,durante un tiempo determinado acompañado de un clip de sonido de una bola de fuego que nos da la introducción a nuestra aplicación BurnChat.
+
 
 
 ## LAYOUT
