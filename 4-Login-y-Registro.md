@@ -23,7 +23,7 @@ En este layout podemos encontrar varias opciones:
 * Enlace directo a nuestro repositorio  en gitHub para poder saber mas sobre nuestra aplicación.
 
 
-Aparte para esta vista añadimos el titulo de nuestra aplicacion acompañado de un mensaje de bienvenida, el cual se encuentra en movimiento y hemos añadido una fuente siendo muy amigable para el usuario.
+Aparte para esta vista añadimos el titulo de nuestra aplicacion acompañado de un mensaje de bienvenida, el cual se encuentra en movimiento añadiendo una fuente ,siendo muy amigable para el usuario.
 
 
 ## LAYOUT
