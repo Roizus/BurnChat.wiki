@@ -30,6 +30,8 @@ Conjunto de usuarios registrados en nuestra aplicación los cuales anteriormente
 
 ![](http://i68.tinypic.com/140dnrc.png)
 
+![](http://i63.tinypic.com/zwz3py.png)
+
 
 ## CÓDIGO
 ***
