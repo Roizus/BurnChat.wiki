@@ -26,11 +26,11 @@ Conjunto de usuarios registrados en nuestra aplicación los cuales anteriormente
 ## LAYOUT
 ***
 
-![](http://i66.tinypic.com/71ie5e.png)
+![](http://i66.tinypic.com/287qf53.png)
 
-![](http://i68.tinypic.com/140dnrc.png)
+![](http://i68.tinypic.com/fcpstv.png)
 
-![](http://i63.tinypic.com/zwz3py.png)
+![](http://i67.tinypic.com/k0g2kn.png)
 
 
 ## CÓDIGO
