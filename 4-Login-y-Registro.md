@@ -29,6 +29,10 @@ Aparte para esta vista añadimos el titulo de nuestra aplicacion acompañado de 
 ## LAYOUT
 ***
 
+![](http://i65.tinypic.com/epf49f.png)
+
+![](http://i63.tinypic.com/282gemw.png)
+
 
 ## CÓDIGO
 ***
