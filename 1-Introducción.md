@@ -34,7 +34,7 @@ pone a prueba nuestros conocimientos y la capacidad de tomar decisiones trabajan
 ## METODOLOGIA
 ***
 
-Hemos dividido la carga de trabajo en dos sprint siguiendo la metodología scrum ayudándonos mediante el uso de herramientas de trabajo para la gestión ágil de las tareas como waffle.
+Hemos dividido la carga de trabajo en dos sprint siguiendo la metodología scrum ayudándonos mediante el uso de herramientas de trabajo para la gestión ágil de las tareas como https://waffle.io/Roizus/BurnChat
 
 
 
