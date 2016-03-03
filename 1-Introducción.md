@@ -20,8 +20,11 @@ pone a prueba nuestros conocimientos y la capacidad de tomar decisiones trabajan
 
 
 
-##  ON FIRE APPS ,EQUIPO DE DESARROLLADORES 
+## EQUIPO DE DESARROLLADORES 
 ***
+
+### ON FIRE APPS: 
+
 * Alvaro Roizo Magan
 * Miguel Angel Garcia Garcia
 * Jose Augusto Camacho Fernandez
