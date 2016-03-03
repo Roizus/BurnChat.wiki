@@ -13,6 +13,8 @@ Tambien hemos implementarlo  para ver los usuarios registrados con un gridView.
 
 ![](http://i63.tinypic.com/2ev562s.png)
 
+![](http://i68.tinypic.com/10olevn.png)
+
 ## CÓDIGO
 ***
 
