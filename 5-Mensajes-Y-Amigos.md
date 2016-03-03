@@ -8,7 +8,8 @@
 Nos encontramos en la parte principal y mas importante de la aplicación en  este layout  podemos observar dos partes : Mensajes recibidos y Amigos podemos movernos de una opción u otra con un menú tab.
 También en la parte superior en el action bar podemos ver varios iconos:
 * El icono de la cámara que nos dará acceso para enviar nuestras fotos o videos (tanto si disponemos de ellos en nuestro dispositivo como si que queremos hacerlo en el mismo momento) también podemos ver que esta la opción de enviar mensajes de texto algo que se encuentra en desarrollo.
-* El icono que nos dará la opción de añadir  amigos o desloguearnos y salir así de nuestra sesión.
+* El icono que nos dará la opción de editar nuestros amigos 
+* Desloguearnos y salir así de nuestra sesión.
 
 
 ### * Mensajes recibidos :
