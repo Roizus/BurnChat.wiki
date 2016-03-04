@@ -43,7 +43,7 @@ lo estamos introducir nuestro usuario y contraseña.
 
 A continuación nos aparecerá la pantalla con un menu en el que podremos ver 
 los mensajes que dispone el usuario como sus amigos disponibles en la aplicación
-Tendremos la opción de mandarles fotos y de retroceder a la pantalla de login.
+Tendremos la opción de mandarles fotos o video incluso mensajes de texto y de retroceder a la pantalla de login.
 
 ##INTERFACE
 
