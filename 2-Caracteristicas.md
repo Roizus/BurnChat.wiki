@@ -59,4 +59,4 @@ tabs_menu.implementada
 
 **Drawables adaptados:** Ahora cada drawable dispone de 4 versiones para optimizar el funcionamiento (hdpi, mdpi, xhdpi, xxhdpi).
 
-**Strings:** Externalización de strings para facilitar la internacionalización de la aplicación en un futuro. 
+**Strings:** Externalización de strings para facilitando la internacionalización de la aplicación. 
